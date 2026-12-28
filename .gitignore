@@ -1,0 +1,8 @@
+Archive/
+bank-data/
+__MACOSX/
+.DS_Store
+._*
+*.pt
+*.pth
+.ipynb_checkpoints/
