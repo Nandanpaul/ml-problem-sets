@@ -5,7 +5,7 @@ Predict whether a bank customer will subscribe to a term deposit (`yes`/`no`), s
 
 ## Data
 Bank Marketing Data Set, `bank-full.csv`: 16 input attributes plus the target `y`, semicolon-separated.
-Assignment copy: <https://drive.google.com/file/d/18KwSR9aVTZRNaOVF76VE9USSEkqnYzzQ/view?usp=sharing>
+Dataset: <https://drive.google.com/file/d/18KwSR9aVTZRNaOVF76VE9USSEkqnYzzQ/view?usp=sharing>
 
 The CSV is **excluded from this repository** . The notebook uses a local copy or downloads it.
 
