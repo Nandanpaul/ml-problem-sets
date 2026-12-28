@@ -32,16 +32,18 @@ Call length is only known after a call, so it cannot be used to decide whom to c
 The final model therefore **excludes `duration`**.
 
 ## Test results
-|             Model                        | Threshold | Accuracy | Precision | Recall | F1    | ROC-AUC |
-| With duration (reference only)           | 0.5       | 0.901    | 0.646     | 0.348  | 0.452 | 0.906   |
-| With duration, balanced (reference only) | 0.5       | 0.846    | 0.418     | 0.814  | 0.553 | 0.908   |
-| No duration                              | 0.5       | 0.893    | 0.664     | 0.180  | 0.283 | 0.772   |
-| No duration, balanced                    | 0.5       | 0.756    | 0.267     | 0.624  | 0.374 | 0.772   |
-| **No duration, tuned threshold**         | 0.192     | 0.870    | 0.447     | 0.452  | 0.449 | 0.772   |
-| Always "no"                              | -         | 0.883    | 0.000     | 0.000  | 0.000 | 0.500   |
 
-![Confusion matrices](outputs/confusion_matrices.png)
-![ROC and PR curves](outputs/roc_pr_curves.png)
+| Model | Threshold | Accuracy | Precision | Recall | F1 | ROC-AUC |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| With duration (reference only) | 0.5 | 0.901 | 0.646 | 0.348 | 0.452 | 0.906 |
+| With duration, balanced (reference only) | 0.5 | 0.846 | 0.418 | 0.814 | 0.553 | 0.908 |
+| No duration | 0.5 | 0.893 | 0.664 | 0.180 | 0.283 | 0.772 |
+| No duration, balanced | 0.5 | 0.756 | 0.267 | 0.624 | 0.374 | 0.772 |
+| **No duration, tuned threshold** | 0.192 | 0.870 | 0.447 | 0.452 | 0.449 | 0.772 |
+| Always "no" | - | 0.883 | 0.000 | 0.000 | 0.000 | 0.500 |
+
+![Confusion matrices](outputs/confusion_matrices.PNG)
+![ROC and PR curves](outputs/roc_pr_curves.PNG)
 
 ## Findings
 - **Accuracy alone misleads.** Always predicting "no" scores 0.883.
