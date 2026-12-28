@@ -54,7 +54,7 @@ The final model therefore **excludes `duration`**.
 The final choice is the model without `duration` at threshold 0.192. If missing a subscriber costs much more than an extra call, the balanced model is a reasonable alternative.
 
 ## What drives the prediction
-![Coefficients](outputs/coefficients.png)
+![Coefficients](outputs/coefficients.PNG)
 
 - **Higher odds:** a successful previous campaign (strongest), contact in March, September, October or December, being retired or a student, and cellular contact.
 - **Lower odds:** contact in January, November, August or July, unknown contact type, a failed previous campaign, and having a housing or personal loan.
