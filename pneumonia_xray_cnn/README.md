@@ -18,14 +18,16 @@ Classify paediatric chest X-rays as NORMAL or PNEUMONIA using a CNN.
 - Model and threshold chosen on validation data.
 
 ## Results
-| Model       | Val accuracy | Test accuracy | Sensitivity | Specificity | Test AUC |
-| Custom CNN  |    0.9800    |    0.8397     |    0.9949   |    0.5812   |  0.9506  |
-| DenseNet121 |    0.9734    |    0.8734     |    0.9923   |    0.6752   |  0.9531  |
 
-Saved raw evaluation metrics are available in [`xray_results.csv`](xray_results.csv).
+| Model | Val accuracy | Test accuracy | Sensitivity | Specificity | Test AUC |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Custom CNN | 0.9800 | 0.8397 | 0.9949 | 0.5812 | 0.9506 |
+| DenseNet121 | 0.9734 | 0.8734 | 0.9923 | 0.6752 | 0.9531 |
 
-![Custom CNN Confusion Matrix](assets/custom_cnn_confusion_matrix.png)
-![DenseNet121 Confusion Matrix](assets/densenet121_confusion_matrix.png)
+Saved raw evaluation metrics are available in `assets/xray_results.csv`.
+
+![Custom CNN Confusion Matrix](assets/custom_cnn_confusion_matrix.PNG)
+![DenseNet121 Confusion Matrix](assets/densenet121_confusion_matrix.PNG)
 
 
 ## Findings
